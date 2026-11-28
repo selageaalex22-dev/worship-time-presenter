@@ -1,0 +1,135 @@
+WORSHIP TIME PRESENTER — LICENȚĂ DE UTILIZARE / END-USER LICENSE AGREEMENT
+Ultima actualizare / Last updated: 13 octombrie 2026 / 13 October 2026
+
+Copyright (c) 2026 Worship Time (worshiptime.app). Toate drepturile rezervate. All rights reserved.
+
+This is proprietary software. It is NOT open source and is NOT licensed under MIT or any other
+open-source license. The English text follows the Romanian one.
+
+==================================================================================================
+ROMÂNĂ
+==================================================================================================
+
+1. Ce este acest document
+   Această licență se aplică aplicației de calculator Worship Time Presenter („Aplicația”), inclusiv
+   programelor de instalare și actualizărilor ei. Instalând sau folosind Aplicația, accepți această
+   licență. Dacă nu o accepți, nu instala și nu folosi Aplicația.
+
+2. Licența pe care o primești
+   Îți acordăm o licență gratuită, neexclusivă, netransferabilă și revocabilă de a instala și folosi
+   Aplicația pe calculatoarele tale sau ale bisericii ori formației tale, împreună cu un cont
+   Worship Time, pentru a prezenta servicii și programe.
+
+3. Ce nu ai voie să faci
+   Cu excepția cazurilor în care legea îți permite expres, nu ai voie:
+   a) să copiezi, să distribui, să vinzi, să închiriezi sau să publici Aplicația ori instalatorii ei,
+      în afară de descărcarea lor din sursele oficiale Worship Time;
+   b) să modifici Aplicația sau să creezi lucrări derivate din ea;
+   c) să decompilezi, să dezasamblezi sau să faci inginerie inversă asupra Aplicației (cu excepția
+      situațiilor permise de lege, de exemplu pentru interoperabilitate);
+   d) să ocolești măsurile de securitate, autentificare sau criptare ale Aplicației ori ale
+      serviciului Worship Time;
+   e) să elimini sau să modifici mențiunile privind drepturile de autor sau această licență.
+
+4. Proprietate
+   Aplicația, codul, designul și mărcile Worship Time aparțin Worship Time. Licența îți dă doar dreptul
+   de folosire descris mai sus; nu îți transferă niciun drept de proprietate.
+
+5. Conținutul tău și serviciul Worship Time
+   Aplicația funcționează cu serviciul online Worship Time. Folosirea contului, a conținutului tău
+   (cântări, programe, servicii) și a datelor personale este guvernată de Termenii de utilizare
+   (https://worshiptime.app/terms) și de Politica de confidențialitate (https://worshiptime.app/privacy).
+   Copiile salvate pe calculator pentru folosirea fără internet sunt criptate și se șterg la
+   deconectare.
+
+6. Componente open source
+   Aplicația include componente open source (de exemplu Tauri, React și alte biblioteci), care rămân
+   sub licențele lor proprii. Această licență nu restrânge drepturile pe care ți le dau acele licențe
+   asupra componentelor respective.
+
+7. Actualizări
+   Aplicația poate verifica, la pornire, dacă există o versiune nouă și ți-o poate oferi spre
+   instalare. Instalarea are loc doar cu acordul tău.
+
+8. Fără garanții
+   Aplicația este oferită „ca atare”, fără garanții de niciun fel, în măsura permisă de lege. Îți
+   recomandăm să verifici prezentarea înainte de fiecare serviciu.
+
+9. Limitarea răspunderii
+   În măsura permisă de lege, Worship Time nu răspunde pentru pierderi indirecte, pierderi de date sau
+   întreruperi rezultate din folosirea Aplicației. Nimic din această licență nu limitează drepturile
+   tale de consumator.
+
+10. Încetare
+    Licența încetează automat dacă încalci această licență. La încetare trebuie să dezinstalezi
+    Aplicația. Poți înceta oricând licența dezinstalând Aplicația.
+
+11. Legea aplicabilă
+    Această licență este guvernată de legea română. Litigiile se soluționează de instanțele competente
+    din România, fără a afecta drepturile tale de consumator.
+
+12. Contact
+    contact@worshiptime.app
+
+==================================================================================================
+ENGLISH
+==================================================================================================
+
+1. What this document is
+   This license applies to the Worship Time Presenter desktop application (the "App"), including its
+   installers and updates. By installing or using the App you accept this license. If you do not
+   accept it, do not install or use the App.
+
+2. The license you receive
+   We grant you a free, non-exclusive, non-transferable, revocable license to install and use the App
+   on your own computers or those of your church or band, together with a Worship Time account, to
+   present services and programs.
+
+3. What you may not do
+   Except where the law expressly allows it, you may not:
+   a) copy, distribute, sell, rent or publish the App or its installers, other than downloading them
+      from official Worship Time sources;
+   b) modify the App or create derivative works from it;
+   c) decompile, disassemble or reverse engineer the App (except where the law allows it, for example
+      for interoperability);
+   d) circumvent the security, sign-in or encryption measures of the App or of the Worship Time
+      service;
+   e) remove or alter copyright notices or this license.
+
+4. Ownership
+   The App, its code, design and the Worship Time marks belong to Worship Time. This license only
+   gives you the right of use described above; it does not transfer any ownership.
+
+5. Your content and the Worship Time service
+   The App works with the Worship Time online service. Your account, your content (songs, programs,
+   services) and your personal data are governed by the Terms of Use (https://worshiptime.app/terms)
+   and the Privacy Policy (https://worshiptime.app/privacy). Copies kept on the computer for use
+   without internet are encrypted and are deleted when you sign out.
+
+6. Open-source components
+   The App includes open-source components (for example Tauri, React and other libraries), which
+   remain under their own licenses. This license does not restrict the rights those licenses give you
+   over those components.
+
+7. Updates
+   The App may check for a new version when it starts and offer it to you. An update is installed
+   only when you choose to install it.
+
+8. No warranty
+   The App is provided "as is", without warranties of any kind, to the extent permitted by law. We
+   recommend checking your presentation before each service.
+
+9. Limitation of liability
+   To the extent permitted by law, Worship Time is not liable for indirect losses, data loss or
+   interruptions resulting from use of the App. Nothing in this license limits your consumer rights.
+
+10. Termination
+    This license ends automatically if you breach it. When it ends you must uninstall the App. You
+    may end it at any time by uninstalling the App.
+
+11. Governing law
+    This license is governed by Romanian law. Disputes are settled by the competent courts of
+    Romania, without affecting your consumer rights.
+
+12. Contact
+    contact@worshiptime.app
